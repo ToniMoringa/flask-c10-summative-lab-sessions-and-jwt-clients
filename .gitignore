@@ -1,0 +1,4 @@
+instance/
+migrations/
+*.db
+.env
